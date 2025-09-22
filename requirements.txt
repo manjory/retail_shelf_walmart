@@ -1,0 +1,27 @@
+# Core
+flask>=2.2
+gunicorn>=20.1
+torch>=2.0.0
+torchvision>=0.15.0
+
+# CV / utilities
+opencv-python>=4.8
+Pillow>=9.5
+tqdm
+numpy
+pandas
+scikit-learn
+
+# NLP eval
+nltk>=3.8
+rouge-score>=0.1.2
+sentencepiece>=0.1.99
+
+# Data & download
+gdown
+kaggle
+requests
+
+# Dev / nice to have
+click
+rich

@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shelf-config
+  namespace: shelf
+data:
+  OCC_EMPTY: "0.03"
+  OCC_HALF: "0.12"
+  OCC_PARTIAL: "0.28"

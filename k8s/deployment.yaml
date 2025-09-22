@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shelf-caption
+  namespace: shelf
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: shelf-caption
+  template:
+    metadata:
+      labels:
+        app: shelf-caption
+    spec:
+      containers:
+      - name: web
+        image: shelf-caption:latest  # change to your registry tag if pushing
+        ports:
+        - containerPort: 5000
+        env:
+        - name: MODEL_PATH
+          value: "/models/model.pt"
+        volumeMounts:
+        - mountPath: /models
+          name: model-volume
+      volumes:
+      - name: model-volume
+        persistentVolumeClaim:
+          claimName: model-pvc
