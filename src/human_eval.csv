@@ -1,0 +1,10 @@
+"image_name,reference_caption,model_caption,grader_score(1-5),notes
+"
+"shelf_full_001.jpg,""Shelf full, products well organized"",""Products neatly stacked on the shelf"",5,""Perfectly matches"""
+"shelf_half_002.jpg,""Shelf half-empty, missing soda bottles"",""Shelf is partially filled"",4,""Good but less detail""
+"
+"shelf_sparse_003.jpg,""Shelf sparse, needs restocking snacks"",""Only a few items left"",3,""Captures idea but vague"""
+"shelf_empty_004.jpg,""Shelf empty, requires immediate restocking"",""The shelf has no items"",5,""Spot on""
+"
+"
+shelf_messy_005.jpg,""Shelf disorganized, products scattered around"",""Products are cluttered"",4,""Accurate but shorter"""

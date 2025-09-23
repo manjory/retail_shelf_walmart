@@ -1,6 +1,6 @@
 import argparse, os, subprocess, json
 from pathlib import Path
-from create_sample_dataset import create_sample_dataset  # reuse your sample creator
+from create_sample_datasets import create_sample_dataset  # reuse your sample creator
 
 def download_sku110k(dest):
     repo = "https://github.com/eg4000/SKU110K_CVPR19.git"
